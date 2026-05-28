@@ -1,0 +1,13 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Docker/Fabric
+docker-volumes/
+crypto-config/
+organizations/
+*.log
+
+# System/Misc
+.DS_Store
